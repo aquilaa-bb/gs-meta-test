@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE CustomLabels [<!ENTITY bbent "BBENTITY-EXPANDED-7Q2">]>
 <CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
     <labels>
         <fullName>BbLabel</fullName>
         <language>en_US</language>
         <protected>false</protected>
         <shortDescription>BbLabel</shortDescription>
-        <value>bb-base-value</value>
+        <value>bb-test1-&bbent;-end</value>
     </labels>
 </CustomLabels>
